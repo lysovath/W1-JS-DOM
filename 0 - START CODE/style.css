@@ -1,0 +1,243 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box
+}
+body{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.header{
+  display: flex;
+  background-color: grey;
+  padding: 20px 30px;
+  justify-content: space-between;
+  align-items: center;
+}
+.brand-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.logo{
+  width:60px;
+}
+.nav-link-container{
+  display: flex;
+  gap: 1rem;
+}
+.nav-link{
+  list-style: none;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 5px 15px;
+}
+.nav-link > button{
+  text-decoration: none;
+  color: white;
+  background-color: transparent;
+  border: none;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: 1.25rem;
+}
+.play-btn{
+  background-color: purple;
+}
+.home-main-content{
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  flex-grow: 1;
+  padding: 5rem;
+}
+.main-quiz{
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(187, 128, 255);
+  font-size: 30px;
+  font-family: calibri;
+  box-sizing: border-box;
+}
+
+#start {
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+  font-size: 300%;
+  cursor: pointer;
+}
+
+#quiz {
+  width: 800px;
+  max-width: 80%;
+  background-color: white;
+  border-radius: 20px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+#question {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+#question-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#choices {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 10px;
+  margin: 20px 0;
+  justify-content: center;
+  align-items: center;
+}
+
+.choice {
+  display: inline-block;
+  text-align: center;
+  width: 100%;
+  height:100%;
+  border: 1px solid grey;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 5px;
+}
+.choice:hover {
+  border: 1px solid rgb(15, 15, 15);
+}
+
+#scoreContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.edit-main-content{
+  display: flex;
+  flex-direction: column;
+  padding: 50px;
+}
+#add-quest-btn{
+  width:fit-content;
+  background-color: purple;
+  color: white;
+  font-size: 1.2rem;
+  padding: 5px 15px;
+  border-radius: 10px;
+}
+.edit-main-content{
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.question-container{
+  display: flex;
+  flex-direction: column;
+  gap:1rem;
+}
+.question-block{
+  display: flex;
+  border-radius: 10px;
+  box-shadow: 1px 1px 1px 1px black;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  gap:1rem;
+}
+.action-img-container{
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.action-img{
+  width: 40px;
+  border-radius: 10px;
+  border: none;
+}
+.action-img > img {
+  width:100%;
+  height: 100%;
+}
+.modal-background{
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+}
+.modify{
+  background-color: white;
+  width: 50%;
+  height: auto;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.modify-header{
+  background-color: purple;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+.modify-container{
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  flex-grow: 1;
+}
+.title-container,
+.answer-container{
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.title-container > label{
+  font-size: 1.2rem;
+}
+.title-container > input,
+.answer-container > input{
+  padding: 5px;
+  font-size: 1rem;
+}
+.btn-container{
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.modify-btn{
+  background-color: purple;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
